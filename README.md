@@ -2,7 +2,7 @@
 
 **Tells Stellar developers when a new lookalike package appears.**
 
-[![CI](https://github.com/impostorwatch/alerts/actions/workflows/ci.yml/badge.svg)](https://github.com/impostorwatch/alerts/actions/workflows/ci.yml) ![Status](https://img.shields.io/badge/status-early%20version-yellow.svg) [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
+[![CI](https://github.com/impostorwatch/alerts/actions/workflows/ci.yml/badge.svg)](https://github.com/impostorwatch/alerts/actions/workflows/ci.yml) [![Malware check](https://github.com/impostorwatch/alerts/actions/workflows/malware.yml/badge.svg)](https://github.com/impostorwatch/alerts/actions/workflows/malware.yml) ![Status](https://img.shields.io/badge/status-early%20version-yellow.svg) [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 
 > **Status:** the program works with one kind of channel, a webhook in Slack's format. We have tested it against a local test server, not yet against Slack itself. The main project is [impostorwatch/impostorwatch](https://github.com/impostorwatch/impostorwatch).
 
