@@ -4,7 +4,14 @@ Thank you for helping. You should be able to go from this page to a useful first
 
 ## Set up
 
-There is nothing to run yet. Work here starts when the main tool can run on a schedule and save its results. To help sooner, look at [impostorwatch/impostorwatch](https://github.com/impostorwatch/impostorwatch).
+You need Go 1.25 or newer. There are no other dependencies.
+
+```bash
+go test -race ./...
+go run ./cmd/alerts send --sample
+```
+
+`internal/sample/results.json` is what `impostorwatch scan --sample --json` prints. GitHub checks that both are still equal, so change the main tool first.
 
 ## Pick an issue
 
