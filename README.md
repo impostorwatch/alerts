@@ -2,7 +2,7 @@
 
 **Tells Stellar developers when a new lookalike package appears.**
 
-![Status](https://img.shields.io/badge/status-early%20version-yellow.svg) [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
+[![CI](https://github.com/impostorwatch/alerts/actions/workflows/ci.yml/badge.svg)](https://github.com/impostorwatch/alerts/actions/workflows/ci.yml) ![Status](https://img.shields.io/badge/status-early%20version-yellow.svg) [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 
 > **Status:** the program works with one kind of channel, a webhook in Slack's format. We have tested it against a local test server, not yet against Slack itself. The main project is [impostorwatch/impostorwatch](https://github.com/impostorwatch/impostorwatch).
 
@@ -97,6 +97,15 @@ internal/outbox/     remembers what was sent and keeps what was not
 internal/channel/    one file per channel
 internal/sample/     invented results, the same as impostorwatch's own sample
 ```
+
+## Tests
+
+```bash
+go vet ./...
+go test -race ./...
+```
+
+The tests use a local test server. They never contact Slack. GitHub also checks that the sample here equals the sample of the main tool.
 
 ## Roadmap
 
