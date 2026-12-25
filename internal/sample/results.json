@@ -1,0 +1,30 @@
+[
+  {
+    "name": "stelar-sdk",
+    "verdict": "known malicious",
+    "match": {
+      "name": "stelar-sdk",
+      "like": "@stellar/stellar-sdk",
+      "rule": "missing letter"
+    },
+    "reasons": [
+      "listed as malware by OSV: MAL-2026-19167",
+      "name resembles @stellar/stellar-sdk (missing letter)",
+      "first published 2026-11-12",
+      "npm has replaced it with a security placeholder"
+    ]
+  },
+  {
+    "name": "stellar-wallet-kit",
+    "verdict": "looks similar",
+    "match": {
+      "name": "stellar-wallet-kit",
+      "like": "@creit.tech/stellar-wallets-kit",
+      "rule": "missing letter"
+    },
+    "reasons": [
+      "name resembles @creit.tech/stellar-wallets-kit (missing letter)",
+      "first published 2026-01-07"
+    ]
+  }
+]
